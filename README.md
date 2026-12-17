@@ -1,4 +1,4 @@
-# Metro — área da kitnet
+# Property area from maps
 
 Aplicação React/Vite em português para contornar um imóvel e obter uma **estimativa** em m². O endereço da Casa Sudoeste já vem preenchido.
 
